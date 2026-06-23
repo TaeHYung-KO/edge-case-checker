@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #FBFBFA;
+  --surface: #FFFFFF;
+  --ink: #1A1C20;
+  --ink-muted: #6B7178;
+  --line: #E6E7E9;
+  --accent: #3B5BDB;
+  --sev-high: #D6336C;
+  --sev-med: #E8842A;
+  --sev-low: #5C940D;
+  --ok: #0CA678;
+  --high-tint: #FCE7EF;
+  --med-tint: #FBEBDC;
+  --low-tint: #EAF3DC;
+  --r: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181C;
+    --surface: #1E2127;
+    --ink: #E8EAED;
+    --ink-muted: #9AA0A8;
+    --line: #2C3038;
+    --accent: #5C7CFA;
+    --sev-high: #F06595;
+    --sev-med: #FFA94D;
+    --sev-low: #94D82D;
+    --ok: #38D9A9;
+    --high-tint: #2A1820;
+    --med-tint: #26201A;
+    --low-tint: #1E2417;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+  font-size: 15px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+  font-size: 12px;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input, textarea {
+  font-family: inherit;
+}
+
+input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+}

@@ -1,0 +1,64 @@
+.echo {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 14px 16px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+@media (max-width: 720px) {
+  .echo {
+    flex-direction: column;
+  }
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.field {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-size: 13px;
+}
+
+.fieldLabel {
+  color: var(--ink-muted);
+  white-space: nowrap;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.fieldValue {
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.editWrap {
+  display: flex;
+  align-items: flex-end;
+  align-self: flex-end;
+}
+
+.editBtn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.editBtn:hover {
+  background: var(--line);
+}
